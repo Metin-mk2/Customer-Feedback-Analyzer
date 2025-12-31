@@ -3,15 +3,8 @@
 A full-stack web app for automated analysis of customer feedback with AI
 support. The application uses modern web technologies and AI services to
 identify sentiment, topics, and trends in customer feedback.
+This service is under active devlopment.
 
-**Dashboard**: Interactive visualizations with Recharts
-
-## 📋 Requirements
-
--   Node.js (v16 or higher)
--   MongoDB 
--   OpenAI API key (optional)
--   Hugging Face API key (optional)
 
 ### Starting the application
 
@@ -20,53 +13,8 @@ identify sentiment, topics, and trends in customer feedback.
 docker-compose up --build
 ```
 
-## Tech Stack
 
-### Backend
-
--   **Runtime**: Node.js
--   **Framework**: Express.js
--   **Database**: MongoDB with Mongoose
--   **Authentication**: JWT + bcrypt
--   **AI Integration**: OpenAI API, Hugging Face models
--   **Validation**: express-validator
--   **Security**: Helmet, CORS
-
-### Frontend
-
--   **Framework**: React 18
--   **Styling**: Tailwind CSS
--   **Charts**: Recharts
--   **State Management**: React Query
--   **Forms**: React Hook Form
--   **Icons**: Lucide React
--   **Routing**: React Router DOM
-
-## Configuration
-
-### AI Provider Setup
-
-#### OpenAI
-
-1.  Visit the OpenAI Platform
-2.  Create an API key
-3.  Add the key to the `.env` file
-
-#### Hugging Face
-
-1.  Visit Hugging Face
-2.  Create an account and API token
-3.  Add the token to the `.env` file
-
-> NOTE: The Hugging Face and OpenAI integrations are under active
-> development. At the moment, only the local variant works.
-
-### Database Setup
-
-The application automatically creates all required collections and
-indexes on first startup.
-
-## 📱 Usage
+## Usage
 
 ### 1. Registration / Login
 
@@ -90,6 +38,47 @@ indexes on first startup.
 -   List of all feedback entries
 -   Filtering by sentiment, topics, and date
 -   Admin features for advanced management
+
+![](resources/feedbackList.png)
+![](resources/dashboard.png)
+
+## Tech Stack
+
+### Backend
+
+-   **Runtime**: Node.js
+-   **Framework**: Express.js
+-   **Database**: MongoDB with Mongoose
+-   **Authentication**: JWT + bcrypt
+-   **AI Integration**: OpenAI API, Hugging Face models
+
+
+### Frontend
+-   **Framework**: React 18
+-   **Styling**: Tailwind CSS
+
+
+## Configuration
+
+### AI Provider Setup
+
+#### OpenAI
+
+1.  Visit the OpenAI Platform
+2.  Create an API key
+3.  Add the key to the `.env` file
+
+#### Hugging Face
+
+1.  Visit Hugging Face
+2.  Create an account and API token
+3.  Add the token to the `.env` file
+
+> NOTE: The Hugging Face and OpenAI integrations are under active
+> development. At the moment, only the local variant works.
+
+
+
 
 ## API Endpoints
 
@@ -120,19 +109,6 @@ indexes on first startup.
 -   `GET /api/dashboard/topics` -- Topic analysis
 -   `GET /api/dashboard/insights` -- Insights
 
-## Deployment
-
-### Production build
-
-``` bash
-# Build frontend
-cd client
-npm run build
-
-# Start backend
-cd server
-npm start
-```
 
 ## Monitoring & Logging
 
