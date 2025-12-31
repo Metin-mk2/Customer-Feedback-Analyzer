@@ -1,0 +1,6 @@
+node_modules
+npm-debug.log
+.venv
+python_api.log
+.git
+.DS_Store
